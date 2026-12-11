@@ -1,0 +1,5 @@
+Pillow==13.0.0
+numpy==2.5.3
+soundfile==0.14.0
+imageio-ffmpeg==0.6.0
+websocket-client==1.9.2
